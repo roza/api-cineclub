@@ -1,0 +1,932 @@
+[
+ {
+  "qid": "Q3073138",
+  "titre": "Fièvre (film, 1921)",
+  "label": "Fièvre",
+  "annee": "1921",
+  "duree": [
+   [
+    "+43",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Louis Delluc",
+    "1924"
+   ]
+  ],
+  "scen": [
+   [
+    "Louis Delluc",
+    "1924"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Fi%C3%A8vre_%281921%29.jpg/500px-Fi%C3%A8vre_%281921%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Fièvre_(1921).jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Fi%C3%A8vre_%281921%29.jpg/500px-Fi%C3%A8vre_%281921%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fi%C3%A8vre_(1921).jpg",
+   "licence": "Public domain",
+   "credit": "Louis Delluc (1890-1924)"
+  }
+ },
+ {
+  "qid": "Q761952",
+  "titre": "L'Arrivée d'un train en gare de La Ciotat",
+  "label": "L'Arrivée d'un train en gare de La Ciotat",
+  "annee": "1896",
+  "duree": [
+   [
+    "+50",
+    "Q11574"
+   ]
+  ],
+  "real": [
+   [
+    "Auguste Lumière",
+    "1954"
+   ],
+   [
+    "Louis Lumière",
+    "1948"
+   ]
+  ],
+  "scen": [],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Cinematograph_Lumiere_advertisement_1895.jpg/500px-Cinematograph_Lumiere_advertisement_1895.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Cinematograph_Lumiere_advertisement_1895.jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Cinematograph_Lumiere_advertisement_1895.jpg/500px-Cinematograph_Lumiere_advertisement_1895.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cinematograph_Lumiere_advertisement_1895.jpg",
+   "licence": "Public domain",
+   "credit": "Henri Brispot"
+  }
+ },
+ {
+  "qid": "Q1198333",
+  "titre": "L'Arroseur arrosé",
+  "label": "L'Arroseur arrosé",
+  "annee": "1895",
+  "duree": [
+   [
+    "+49",
+    "Q11574"
+   ]
+  ],
+  "real": [
+   [
+    "Louis Lumière",
+    "1948"
+   ]
+  ],
+  "scen": [
+   [
+    "Auguste et Louis Lumière",
+    null
+   ]
+  ],
+  "musique": [],
+  "domaine_public": false,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Le_Jardinier_%28l%27Arroseur_arros%C3%A9%29_%281895%29.webm/500px--Le_Jardinier_%28l%27Arroseur_arros%C3%A9%29_%281895%29.webm.jpg",
+  "fichier": "Le_Jardinier_(l'Arroseur_arrosé)_(1895).webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Le_Jardinier_%28l%27Arroseur_arros%C3%A9%29_%281895%29.webm/500px--Le_Jardinier_%28l%27Arroseur_arros%C3%A9%29_%281895%29.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Jardinier_(l%27Arroseur_arros%C3%A9)_(1895).webm",
+   "licence": "Public domain",
+   "credit": "Louis Lumière"
+  }
+ },
+ {
+  "qid": "Q431093",
+  "titre": "L'Aurore (film, 1927)",
+  "label": "L'Aurore",
+  "annee": "1927",
+  "duree": [
+   [
+    "+91",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "F. W. Murnau",
+    "1931"
+   ]
+  ],
+  "scen": [
+   [
+    "Carl Mayer",
+    "1944"
+   ],
+   [
+    "Hermann Sudermann",
+    "1928"
+   ]
+  ],
+  "musique": [
+   [
+    "Hugo Riesenfeld",
+    "1939"
+   ]
+  ],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Sunrise_-_A_Song_of_Two_Humans.jpg/500px-Sunrise_-_A_Song_of_Two_Humans.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Sunrise_-_A_Song_of_Two_Humans.jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Sunrise_-_A_Song_of_Two_Humans.jpg/500px-Sunrise_-_A_Song_of_Two_Humans.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunrise_-_A_Song_of_Two_Humans.jpg",
+   "licence": "Public domain",
+   "credit": "Breve Storia del Cinema"
+  }
+ },
+ {
+  "qid": "Q934068",
+  "titre": "La Coquille et le Clergyman",
+  "label": "La Coquille et le Clergyman",
+  "annee": "1928",
+  "duree": [
+   [
+    "+44",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Germaine Dulac",
+    "1942"
+   ]
+  ],
+  "scen": [
+   [
+    "Antonin Artaud",
+    "1948"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/La_coquille_et_le_clergyman_4.jpg/500px-La_coquille_et_le_clergyman_4.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "La_coquille_et_le_clergyman_4.jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/La_coquille_et_le_clergyman_4.jpg/500px-La_coquille_et_le_clergyman_4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_coquille_et_le_clergyman_4.jpg",
+   "licence": "Public domain",
+   "credit": "Germaine Dulac"
+  }
+ },
+ {
+  "qid": "Q8665",
+  "titre": "La Sortie de l'usine Lumière à Lyon",
+  "label": "La Sortie de l'usine Lumière à Lyon",
+  "annee": "1895",
+  "duree": [
+   [
+    "+42",
+    "Q11574"
+   ]
+  ],
+  "real": [
+   [
+    "Louis Lumière",
+    "1948"
+   ]
+  ],
+  "scen": [],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sortieusinelumiere.jpg/500px-Sortieusinelumiere.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Sortieusinelumiere.jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sortieusinelumiere.jpg/500px-Sortieusinelumiere.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sortieusinelumiere.jpg",
+   "licence": "Public domain",
+   "credit": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "qid": "Q905932",
+  "titre": "Le Lys brisé (film, 1919)",
+  "label": "Le Lys brisé",
+  "annee": "1919",
+  "duree": [
+   [
+    "+90",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "D. W. Griffith",
+    "1948"
+   ]
+  ],
+  "scen": [
+   [
+    "D. W. Griffith",
+    "1948"
+   ]
+  ],
+  "musique": [
+   [
+    "D. W. Griffith",
+    "1948"
+   ]
+  ],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Broken_Blossoms.webm/500px--Broken_Blossoms.webm.jpg",
+  "fichier": "Broken_Blossoms.webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Broken_Blossoms.webm/500px--Broken_Blossoms.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Broken_Blossoms.webm",
+   "licence": "Public domain",
+   "credit": "D. W. Griffith"
+  }
+ },
+ {
+  "qid": "Q244971",
+  "titre": "Le Voyage dans la Lune",
+  "label": "Le Voyage dans la Lune",
+  "annee": "1902",
+  "duree": [
+   [
+    "+16",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Voyage_dans_la_lune_title_card.png/500px-Voyage_dans_la_lune_title_card.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Voyage_dans_la_lune_title_card.png",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Voyage_dans_la_lune_title_card.png/500px-Voyage_dans_la_lune_title_card.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Voyage_dans_la_lune_title_card.png",
+   "licence": "Public domain",
+   "credit": "Georges Méliès"
+  }
+ },
+ {
+  "qid": "Q151895",
+  "titre": "Nosferatu le vampire",
+  "label": "Nosferatu le vampire",
+  "annee": "1922",
+  "duree": [
+   [
+    "+94",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "F. W. Murnau",
+    "1931"
+   ]
+  ],
+  "scen": [
+   [
+    "Henrik Galeen",
+    "1949"
+   ]
+  ],
+  "musique": [
+   [
+    "Hans Erdmann",
+    "1942"
+   ]
+  ],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Film_Nosferatu_%28van_F%2C_SFA008003709.jpg/500px-Film_Nosferatu_%28van_F%2C_SFA008003709.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Film_Nosferatu_(van_F,_SFA008003709.jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Film_Nosferatu_%28van_F%2C_SFA008003709.jpg/500px-Film_Nosferatu_%28van_F%2C_SFA008003709.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Film_Nosferatu_(van_F,_SFA008003709.jpg",
+   "licence": "Public domain",
+   "credit": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "qid": "Q2517806",
+  "titre": "Within Our Gates",
+  "label": "Within Our Gates",
+  "annee": "1920",
+  "duree": [
+   [
+    "+79",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Oscar Micheaux",
+    "1951"
+   ]
+  ],
+  "scen": [
+   [
+    "Oscar Micheaux",
+    "1951"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Within_Our_Gates_%281920%29.webm/250px--Within_Our_Gates_%281920%29.webm.jpg",
+  "fichier": "Within_Our_Gates_(1920).webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Within_Our_Gates_%281920%29.webm/250px--Within_Our_Gates_%281920%29.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Within_Our_Gates_(1920).webm",
+   "licence": "Public domain",
+   "credit": "Oscar Micheaux"
+  }
+ },
+ {
+  "qid": "Q94748",
+  "titre": "Fantasmagorie (film, 1908)",
+  "label": null,
+  "annee": "1908",
+  "duree": [
+   [
+    "+1",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Émile Cohl",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Émile Cohl",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Fantasmagorie_%281908%29.webm/500px--Fantasmagorie_%281908%29.webm.jpg",
+  "fichier": "Fantasmagorie_(1908).webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Fantasmagorie_%281908%29.webm/500px--Fantasmagorie_%281908%29.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fantasmagorie_(1908).webm",
+   "licence": "Public domain",
+   "credit": "Émile Cohl"
+  }
+ },
+ {
+  "qid": "Q470329",
+  "titre": "Le Vol du grand rapide",
+  "label": "Le Vol du grand rapide",
+  "annee": "1903",
+  "duree": [
+   [
+    "+12",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Edwin S. Porter",
+    "1941"
+   ]
+  ],
+  "scen": [
+   [
+    "Edwin S. Porter",
+    "1941"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/The_Great_Train_Robbery_1903.webm/500px--The_Great_Train_Robbery_1903.webm.jpg",
+  "fichier": "The_Great_Train_Robbery_1903.webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/The_Great_Train_Robbery_1903.webm/500px--The_Great_Train_Robbery_1903.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_1903.webm",
+   "licence": "Public domain",
+   "credit": "Edwin Stanton Porter"
+  }
+ },
+ {
+  "qid": "Q2563734",
+  "titre": "Le Voyage à travers l'impossible",
+  "label": "Le Voyage à travers l'impossible",
+  "annee": "1904",
+  "duree": [
+   [
+    "+24",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/M%C3%A9li%C3%A8s%2C_Le_voyage_a_travers_l%27impossible1904_coloriz%C3%A9e_01.jpg/500px-M%C3%A9li%C3%A8s%2C_Le_voyage_a_travers_l%27impossible1904_coloriz%C3%A9e_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Méliès,_Le_voyage_a_travers_l'impossible1904_colorizée_01.jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/M%C3%A9li%C3%A8s%2C_Le_voyage_a_travers_l%27impossible1904_coloriz%C3%A9e_01.jpg/500px-M%C3%A9li%C3%A8s%2C_Le_voyage_a_travers_l%27impossible1904_coloriz%C3%A9e_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Le_voyage_a_travers_l%27impossible1904_coloriz%C3%A9e_01.jpg",
+   "licence": "Public domain",
+   "credit": "see filename or category"
+  }
+ },
+ {
+  "qid": "Q2071862",
+  "titre": "Barbe-Bleue (film, 1901)",
+  "label": "Barbe-Bleue",
+  "annee": "1901",
+  "duree": [
+   [
+    "+9",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%D0%9C%D0%B5%D0%BB%D1%8C%D0%B5%D1%81_%D0%A1%D0%B8%D0%BD%D1%8F%D1%8F_%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_1901.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fichier": "Мельес_Синяя_борода_1901.jpg",
+  "commons": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%D0%9C%D0%B5%D0%BB%D1%8C%D0%B5%D1%81_%D0%A1%D0%B8%D0%BD%D1%8F%D1%8F_%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_1901.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BB%D1%8C%D0%B5%D1%81_%D0%A1%D0%B8%D0%BD%D1%8F%D1%8F_%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_1901.jpg",
+   "licence": "Public domain",
+   "credit": "Georges Méliès (died in 1938, 70+ years elapsed)"
+  }
+ },
+ {
+  "qid": "Q2117418",
+  "titre": "Cendrillon (film, 1899)",
+  "label": "Cendrillon",
+  "annee": "1899",
+  "duree": [
+   [
+    "+6",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/M%C3%A9li%C3%A8s%2C_Cinderella_%28Star_Film_219-224%2C_1899%29.jpg/500px-M%C3%A9li%C3%A8s%2C_Cinderella_%28Star_Film_219-224%2C_1899%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Méliès,_Cinderella_(Star_Film_219-224,_1899).jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/M%C3%A9li%C3%A8s%2C_Cinderella_%28Star_Film_219-224%2C_1899%29.jpg/500px-M%C3%A9li%C3%A8s%2C_Cinderella_%28Star_Film_219-224%2C_1899%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s,_Cinderella_(Star_Film_219-224,_1899).jpg",
+   "licence": "Public domain",
+   "credit": "Georges Méliès"
+  }
+ },
+ {
+  "qid": "Q1851504",
+  "titre": "L'Homme à la tête en caoutchouc",
+  "label": "L'Homme à la tête en caoutchouc",
+  "annee": "1901",
+  "duree": [
+   [
+    "+3",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://upload.wikimedia.org/wikipedia/commons/a/a5/L%27hommealat%C3%AAtet.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fichier": "L'hommealatêtet.jpg",
+  "commons": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/L%27hommealat%C3%AAtet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:L%27hommealat%C3%AAtet.jpg",
+   "licence": "Public domain",
+   "credit": "The original uploader was Dr. Blofeld at English Wikipedia."
+  }
+ },
+ {
+  "qid": "Q1140961",
+  "titre": "L'Éclipse du soleil en pleine lune",
+  "label": "L'Éclipse du soleil en pleine lune",
+  "annee": "1907",
+  "duree": [
+   [
+    "+9",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B0%D1%82%D0%BC%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D1%8F.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fichier": "Солнечное_затмение_и_другие_космические_происшествия.jpg",
+  "commons": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B0%D1%82%D0%BC%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D1%8F.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%BB%D0%BD%D0%B5%D1%87%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B0%D1%82%D0%BC%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B8_%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D0%B5_%D0%BA%D0%BE%D1%81%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B8%D1%81%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D1%8F.jpg",
+   "licence": "Public domain",
+   "credit": "Georges Méliès (died in 1938, 70+ years elapsed)"
+  }
+ },
+ {
+  "qid": "Q3224944",
+  "titre": "Le Mélomane",
+  "label": "Le Mélomane",
+  "annee": "1903",
+  "duree": [
+   [
+    "+3",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/M%C3%A9li%C3%A8s_M%C3%A9lomane.jpg/500px-M%C3%A9li%C3%A8s_M%C3%A9lomane.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Méliès_Mélomane.jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/M%C3%A9li%C3%A8s_M%C3%A9lomane.jpg/500px-M%C3%A9li%C3%A8s_M%C3%A9lomane.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9li%C3%A8s_M%C3%A9lomane.jpg",
+   "licence": "Public domain",
+   "credit": "Georges Méliès"
+  }
+ },
+ {
+  "qid": "Q797978",
+  "titre": "Le Repas de bébé",
+  "label": "Le Repas de bébé",
+  "annee": "1895",
+  "duree": [
+   [
+    "+41",
+    "Q11574"
+   ]
+  ],
+  "real": [
+   [
+    "Louis Lumière",
+    "1948"
+   ]
+  ],
+  "scen": [],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Repas_de_b%C3%A9b%C3%A9.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "fichier": "Repas_de_bébé.jpg",
+  "commons": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Repas_de_b%C3%A9b%C3%A9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Repas_de_b%C3%A9b%C3%A9.jpg",
+   "licence": "Public domain",
+   "credit": "w:Louis Lumière"
+  }
+ },
+ {
+  "qid": "Q1995323",
+  "titre": "Le Royaume des fées",
+  "label": "Le Royaume des fées",
+  "annee": "1903",
+  "duree": [
+   [
+    "+16",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Le_Royaume_des_f%C3%A9es_%281903%29.webm/500px--Le_Royaume_des_f%C3%A9es_%281903%29.webm.jpg",
+  "fichier": "Le_Royaume_des_fées_(1903).webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Le_Royaume_des_f%C3%A9es_%281903%29.webm/500px--Le_Royaume_des_f%C3%A9es_%281903%29.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Royaume_des_f%C3%A9es_(1903).webm",
+   "licence": "Public domain",
+   "credit": "Georges Méliès"
+  }
+ },
+ {
+  "qid": "Q16654396",
+  "titre": "Le Spectre rouge",
+  "label": "Le Spectre rouge",
+  "annee": "1907",
+  "duree": [
+   [
+    "+9",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Segundo de Chomón",
+    "1929"
+   ],
+   [
+    "Ferdinand Zecca",
+    "1947"
+   ]
+  ],
+  "scen": [
+   [
+    "Segundo de Chomón",
+    "1929"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Le_Spectre_rouge_%281907%29.webm/500px--Le_Spectre_rouge_%281907%29.webm.jpg",
+  "fichier": "Le_Spectre_rouge_(1907).webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Le_Spectre_rouge_%281907%29.webm/500px--Le_Spectre_rouge_%281907%29.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Spectre_rouge_(1907).webm",
+   "licence": "Public domain",
+   "credit": "Segundo de Chomón"
+  }
+ },
+ {
+  "qid": "Q232133",
+  "titre": "Les Deux Orphelines (film, 1921)",
+  "label": "Les Deux Orphelines",
+  "annee": "1921",
+  "duree": [
+   [
+    "+150",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "D. W. Griffith",
+    "1948"
+   ]
+  ],
+  "scen": [
+   [
+    "D. W. Griffith",
+    "1948"
+   ]
+  ],
+  "musique": [
+   [
+    "Louis F. Gottschalk",
+    "1934"
+   ]
+  ],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Poster_-_Orphans_of_the_Storm_01.jpg/500px-Poster_-_Orphans_of_the_Storm_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Poster_-_Orphans_of_the_Storm_01.jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Poster_-_Orphans_of_the_Storm_01.jpg/500px-Poster_-_Orphans_of_the_Storm_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Poster_-_Orphans_of_the_Storm_01.jpg",
+   "licence": "Public domain",
+   "credit": "A.E. Richardson Company"
+  }
+ },
+ {
+  "qid": "Q3022144",
+  "titre": "Taris, roi de l'eau",
+  "label": "Taris, roi de l'eau",
+  "annee": "1931",
+  "duree": [
+   [
+    "+10",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Jean Vigo",
+    "1934"
+   ]
+  ],
+  "scen": [],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": null,
+  "fichier": null,
+  "commons": {}
+ },
+ {
+  "qid": "Q959124",
+  "titre": "À la conquête du pôle",
+  "label": "À la conquête du pôle",
+  "annee": "1912",
+  "duree": [
+   [
+    "+33",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Conquest_of_the_Pole_1912_Melies.jpg/500px-Conquest_of_the_Pole_1912_Melies.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "fichier": "Conquest_of_the_Pole_1912_Melies.jpg",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Conquest_of_the_Pole_1912_Melies.jpg/500px-Conquest_of_the_Pole_1912_Melies.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conquest_of_the_Pole_1912_Melies.jpg",
+   "licence": "Public domain",
+   "credit": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "qid": "Q1455089",
+  "titre": "L'Auberge ensorcelée",
+  "label": "L'Auberge ensorcelée",
+  "annee": "1897",
+  "duree": [
+   [
+    "+2",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/L%27auberge_ensorcel%C3%A9e_%281897%29_-_yt.webm/330px--L%27auberge_ensorcel%C3%A9e_%281897%29_-_yt.webm.jpg",
+  "fichier": "L'auberge_ensorcelée_(1897)_-_yt.webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/L%27auberge_ensorcel%C3%A9e_%281897%29_-_yt.webm/330px--L%27auberge_ensorcel%C3%A9e_%281897%29_-_yt.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:L%27auberge_ensorcel%C3%A9e_(1897)_-_yt.webm",
+   "licence": "Public domain",
+   "credit": "Georges Méliès"
+  }
+ },
+ {
+  "qid": "Q1319849",
+  "titre": "Le Chaudron infernal",
+  "label": "Le Chaudron infernal",
+  "annee": "1903",
+  "duree": [
+   [
+    "+1",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [
+   [
+    "Gaston Méliès",
+    "1915"
+   ]
+  ],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Le_Chaudron_infernal_%281903%29.webm/500px--Le_Chaudron_infernal_%281903%29.webm.jpg",
+  "fichier": "Le_Chaudron_infernal_(1903).webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Le_Chaudron_infernal_%281903%29.webm/500px--Le_Chaudron_infernal_%281903%29.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Chaudron_infernal_(1903).webm",
+   "licence": "Public domain",
+   "credit": "Georges Méliès"
+  }
+ },
+ {
+  "qid": "Q4515148",
+  "titre": "Les Quatre Cents Farces du diable",
+  "label": "Les Quatre cents farces du diable",
+  "annee": "1906",
+  "duree": [
+   [
+    "+17",
+    "Q7727"
+   ]
+  ],
+  "real": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "scen": [
+   [
+    "Georges Méliès",
+    "1938"
+   ]
+  ],
+  "musique": [],
+  "domaine_public": true,
+  "affiche": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_Merry_frolics_of_Satan_%281906%29.webm/500px--The_Merry_frolics_of_Satan_%281906%29.webm.jpg",
+  "fichier": "The_Merry_frolics_of_Satan_(1906).webm",
+  "commons": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_Merry_frolics_of_Satan_%281906%29.webm/500px--The_Merry_frolics_of_Satan_%281906%29.webm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Merry_frolics_of_Satan_(1906).webm",
+   "licence": "Public domain",
+   "credit": "Georges Méliès"
+  }
+ }
+]
